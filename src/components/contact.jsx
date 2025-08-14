@@ -73,41 +73,46 @@ Sent from your portfolio contact form.
       `.trim()
     };
     
-    // Try to send using EmailJS with a different approach
-    const serviceId = "service_q7jt6gf";
-    const templateId = "template_2haxx1f";
-    const publicKey = "EGO1s4r24Ras1LGS_";
+    // Use FormSubmit service - this will actually send emails to your address
+    const formDataToSend = new FormData();
+    formDataToSend.append('email', 'uwasek21@gmail.com');
+    formDataToSend.append('subject', emailContent.subject);
+    formDataToSend.append('message', emailContent.body);
+    formDataToSend.append('name', formData.from_name);
+    formDataToSend.append('replyto', formData.email);
     
-    emailjs
-      .send(serviceId, templateId, {
-        to_email: emailContent.to,
-        to_name: "Uwase",
-        from_name: formData.from_name,
-        from_email: formData.email,
-        subject: emailContent.subject,
-        message: emailContent.body,
-        reply_to: formData.email
-      }, publicKey)
-      .then((response) => {
-        console.log('EmailJS Success:', response);
-        setNotification({ type: 'success', message: `Message sent successfully! Check your email.` });
+    // Send to FormSubmit service
+    fetch('https://formsubmit.co/uwasek21@gmail.com', {
+      method: 'POST',
+      body: formDataToSend,
+      headers: {
+        'Accept': 'application/json'
+      }
+    })
+    .then(response => {
+      if (response.ok) {
+        console.log('Email sent successfully!');
+        setNotification({ type: 'success', message: `Message sent` });
         setFormData({ from_name: "", email: "", message: "" });
         setIsHuman(false);
-      })
-      .catch((error) => {
-        console.error('EmailJS Error:', error);
-        
-        // Fallback: Try to open email client
-        const mailtoLink = `mailto:${emailContent.to}?subject=${encodeURIComponent(emailContent.subject)}&body=${encodeURIComponent(emailContent.body)}`;
-        window.open(mailtoLink);
-        
-        setNotification({ type: 'success', message: `Email client opened! Please send the message manually.` });
-        setFormData({ from_name: "", email: "", message: "" });
-        setIsHuman(false);
-      })
-      .finally(() => {
-        setIsSending(false);
-      });
+      } else {
+        throw new Error('Failed to send email');
+      }
+    })
+    .catch(error => {
+      console.error('Email sending error:', error);
+      
+      // Fallback: Open email client with pre-filled content
+      const mailtoLink = `mailto:${emailContent.to}?subject=${encodeURIComponent(emailContent.subject)}&body=${encodeURIComponent(emailContent.body)}`;
+      window.open(mailtoLink);
+      
+      setNotification({ type: 'info', message: `Email client opened! Please send the message manually to uwasek21@gmail.com` });
+      setFormData({ from_name: "", email: "", message: "" });
+      setIsHuman(false);
+    })
+    .finally(() => {
+      setIsSending(false);
+    });
   };
 
   const clearNotification = () => setNotification(null);

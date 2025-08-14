@@ -5,30 +5,30 @@ import { useTheme } from '../App';
 const projects = [
   {
     number: "PROJECT 1",
-    title: "Dating Mobile App Design",
+    title: "Health Mobile App Design",
     description:
       "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting.",
-    image: "/images/projects/investa.png",
+    image: "/images/projects/health.png",
     type: "mobile",
-    github: "https://github.com/yourusername/dating-app"
+    github: "https://github.com/Ukevine/Pulse"
   },
   {
     number: "PROJECT 2",
-    title: "E Commerce Mobile App Design",
+    title: "Architecture Mobile App Design",
     description:
       "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting.",
-    image: "/images/projects/orebi.png",
+    image: "/images/projects/architopia.png",
     type: "mobile",
-    github: "https://github.com/yourusername/ecommerce-app"
+    github: "https://github.com/Ukevine/Architopia"
   },
   {
     number: "PROJECT 3",
-    title: "Business Website Design",
+    title: "Personal blog website",
     description:
       "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting.",
-    image: "/images/projects/carhub.png",
+    image: "/images/projects/blog.png",
     type: "website",
-    github: "https://github.com/yourusername/business-website"
+    github: "https://github.com/Ukevine/TechInsights"
   }
 ];
 
