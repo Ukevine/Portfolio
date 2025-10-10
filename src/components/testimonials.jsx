@@ -6,24 +6,24 @@ const testimonials = [
     name: "TETA Ciara",
     text: (
       <>
-        Fantastic experience working with <a href="#" className="testimonial-link">Webskitters!</a> They designed my website beautifully and seamlessly migrated my blog content from my previous site. The final result is elegant, professional, and exactly what I envisioned.
+        Fantastic experience working with this person.They designed my website beautifully and seamlessly migrated my blog content from my previous site. The final result is elegant, professional, and exactly what I envisioned.
       </>
     ),
     highlight: "Highly recommend!",
     stars: 5,
   },
   {
-    name: "Sarah Johnson",
+    name: "Kellia IRISA",
     text: (
       <>
-        Working with this team was an absolute pleasure! They transformed my outdated website into a modern, responsive masterpiece. Their attention to detail and creative solutions exceeded my expectations.
+        Working with this person was an absolute pleasure! They transformed my outdated website into a modern, responsive masterpiece. Their attention to detail and creative solutions exceeded my expectations.
       </>
     ),
     highlight: "Exceeded expectations!",
     stars: 5,
   },
   {
-    name: "Michael Chen",
+    name: "Elvin HUMURA",
     text: (
       <>
         The level of professionalism and technical expertise is outstanding. They not only delivered a stunning website but also provided valuable insights that helped improve my online presence significantly.

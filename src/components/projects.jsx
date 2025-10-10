@@ -7,7 +7,7 @@ const projects = [
     number: "PROJECT 1",
     title: "Health Mobile App Design",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting.",
+      "PULSE is a smart health mobile app that helps users track their well-being, stay active, and access real-time emergency support..",
     image: "/images/projects/health.png",
     type: "mobile",
     github: "https://github.com/Ukevine/Pulse"
@@ -16,7 +16,7 @@ const projects = [
     number: "PROJECT 2",
     title: "Architecture Mobile App Design",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting.",
+      "Architopia is an architecture app that connects architects with clients, making it easy to collaborate, share designs, and bring creative visions to life.",
     image: "/images/projects/architopia.png",
     type: "mobile",
     github: "https://github.com/Ukevine/Architopia"
@@ -25,7 +25,7 @@ const projects = [
     number: "PROJECT 3",
     title: "Personal blog website",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting.",
+      "TechInsights is a personal blog where I share my thoughts, experiences, and discoveries about the latest trends and innovations in technology.",
     image: "/images/projects/blog.png",
     type: "website",
     github: "https://github.com/Ukevine/TechInsights"
